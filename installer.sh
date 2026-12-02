@@ -62,7 +62,7 @@ install_helix() {
         --config 'build.rustflags="-C target-cpu=native"' \
         --path ~/Downloads/helix/helix-term \
         --locked
-    ln -sf ~/Downloads/helix/runtime ~/.config/helix/runtime
+    ln -sfn ~/Downloads/helix/runtime ~/.config/helix/runtime
 }
 
 mkdir -p ~/.personalrc
