@@ -105,7 +105,11 @@ fi
 # Generic installation
 if [[ $install -eq 1 ]]; then
     # Install fzf
-    git clone --depth 1 https://github.com/junegunn/fzf.git ~/.fzf
+    if [ -d ~/.fzf ]; then
+        git -C ~/.fzf pull
+    else
+        git clone --depth 1 https://github.com/junegunn/fzf.git ~/.fzf
+    fi
     ~/.fzf/install --all
 
     # Install Rust
