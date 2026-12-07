@@ -1,5 +1,7 @@
 pane_frames false
 show_startup_tips false
+show_release_notes false
+nested_session_handling "descend"
 theme_dark "default"
 theme_light "default-light"
 explicit_theme_hue "dark"
